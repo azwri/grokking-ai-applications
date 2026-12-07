@@ -9,6 +9,3 @@ in both langflow and langchain.
 ```bash
 uv run langflow run
 ```
-and the credentials are:
-user: langflow
-password: password
